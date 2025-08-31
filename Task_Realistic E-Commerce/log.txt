@@ -1,0 +1,10 @@
+[2025-08-31 15:20:03.996791] The Function 'add_item_by_id' is called ..
+[2025-08-31 15:20:04.000299] The Added items : Phone (x2) - Total : 1600 
+[2025-08-31 15:20:04.002287] The Function 'add_item_by_id' is called ..
+[2025-08-31 15:20:04.005304] The Added items : Headphones (x6) - Total : 900 
+[2025-08-31 15:20:04.006967] The Function 'add_item_by_id' is called ..
+[2025-08-31 15:20:04.008777] The Invalid Product ID attempt! : 55 No. 
+[2025-08-31 15:20:04.010339] The Function 'set_discount_rate' is called ..
+[2025-08-31 15:20:04.011818] Discount_rate set to 10%
+[2025-08-31 15:20:04.014156] The Function 'calculate_totalprice' is called ..
+[2025-08-31 15:20:04.016201] The Total_Price with discount % : 2250.0 
